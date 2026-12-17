@@ -341,25 +341,32 @@
       text-transform:uppercase; 
       color: inherit; }
 
-   /* Project Tags */
-   .project-tags {
+   /* Project Image Tags */
+   .project-image {
+       position: relative;
+       overflow: hidden; }
+   
+   .project-image .project-tags {
+       position: absolute;
+       bottom: 12px;
+       left: 12px;
        display: flex;
        flex-wrap: wrap;
        gap: 6px;
-       padding-left: clamp(2px, 0.35vw, 4px);
-       margin-top: 8px; }
+       padding: 0;
+       margin: 0;
+       z-index: 2; }
    
-   .project-tags span {
-       display: inline-block;
-       padding: 4px 10px;
-       border: 1px solid rgba(58, 90, 64, 0.3);
+   .project-image .project-tags span {
+       padding: 5px 10px;
        border-radius: 20px;
-       background: rgba(88, 129, 87, 0.08);
+       background: rgba(250, 249, 247, 0.92);
        color: var(--green);
        font-size: clamp(9px, 0.8vw, 11px);
        line-height: 1.4;
-       font-weight: 400;
-       white-space: nowrap; }
+       font-weight: 500;
+       white-space: nowrap;
+       backdrop-filter: blur(6px); }
 
    /* Media Ratio */
    .media--1x1 { aspect-ratio: 1/1; }
