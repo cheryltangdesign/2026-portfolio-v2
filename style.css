@@ -355,14 +355,15 @@
        gap: 6px;
        padding: 0;
        margin: 0;
-       z-index: 2; }
+       z-index: 5; }
    
    .project-image .project-tags span {
+       display: inline-block;
        padding: 5px 10px;
        border-radius: 20px;
-       background: rgba(250, 249, 247, 0.92);
+       background: rgba(250, 249, 247, 0.95);
        color: var(--green);
-       font-size: clamp(9px, 0.8vw, 11px);
+       font-size: 11px;
        line-height: 1.4;
        font-weight: 500;
        white-space: nowrap;
