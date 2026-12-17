@@ -628,6 +628,11 @@ section:not(.hero):not(.project-hero).is-visible {
   font-size: var(--body);
   line-height: 1.5; }
 
+.project-media-grid figure video {
+  display: block;
+  width: 100%;
+  height: auto; }
+
 .project .section-title { margin-bottom: 12px; }
 
 /* Image Groups */
