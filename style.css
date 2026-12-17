@@ -341,6 +341,26 @@
       text-transform:uppercase; 
       color: inherit; }
 
+   /* Project Tags */
+   .project-tags {
+       display: flex;
+       flex-wrap: wrap;
+       gap: 6px;
+       padding-left: clamp(2px, 0.35vw, 4px);
+       margin-top: 8px; }
+   
+   .project-tags span {
+       display: inline-block;
+       padding: 4px 10px;
+       border: 1px solid rgba(58, 90, 64, 0.3);
+       border-radius: 20px;
+       background: rgba(88, 129, 87, 0.08);
+       color: var(--green);
+       font-size: clamp(9px, 0.8vw, 11px);
+       line-height: 1.4;
+       font-weight: 400;
+       white-space: nowrap; }
+
    /* Media Ratio */
    .media--1x1 { aspect-ratio: 1/1; }
    .media--16x9 { aspect-ratio: 16/9; }
