@@ -628,6 +628,15 @@ section:not(.hero):not(.project-hero).is-visible {
   font-size: var(--body);
   line-height: 1.5; }
 
+
+.project-media-grid figcaption a {
+  color: var(--grey-light);
+  text-decoration: none;
+  transition: color 0.2s ease; }
+
+.project-media-grid figcaption a:hover {
+  color: var(--green); }
+
 .project-media-grid figure video {
   display: block;
   width: 100%;
