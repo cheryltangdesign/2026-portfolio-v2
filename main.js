@@ -45,3 +45,25 @@ const observer = new IntersectionObserver(
 sections.forEach((section) => {
   observer.observe(section);
 });
+
+
+const lightbox = document.getElementById('lightbox');
+
+if (lightbox) {
+  const lightboxImg = lightbox.querySelector('img');
+
+  document.querySelectorAll('.image-zoom img').forEach(img => {
+    img.addEventListener('click', () => {
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  lightbox.addEventListener('click', () => {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+    lightboxImg.src = '';
+  });
+}
