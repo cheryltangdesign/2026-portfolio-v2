@@ -336,6 +336,8 @@
 document.querySelectorAll('.image-zoom').forEach(image => {
   image.addEventListener('click', () => {
     image.classList.toggle('is-zoomed');
+    document.body.style.overflow =
+      image.classList.contains('is-zoomed') ? 'hidden' : '';
   });
 });
 </script>
