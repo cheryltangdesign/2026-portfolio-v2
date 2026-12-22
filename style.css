@@ -678,6 +678,41 @@ section:not(.hero):not(.project-hero).is-visible {
 .project-gallery--2 { grid-template-columns: repeat(2, 1fr); }
 .project-gallery--3 { grid-template-columns: repeat(3, 1fr); }
 
+/* Image Zoom */
+.image-zoom {
+    position: relative;
+    display: block;
+    width: 100%;
+    cursor: zoom-in;
+    overflow: hidden; }
+
+.image-zoom img {
+    display: block;
+    width: 100%;
+    height: auto; }
+
+.image-zoom-icon {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--green);
+    font-size: 16px;
+    line-height: 1;
+
+    border-radius: 3px;
+    transition: background 0.25s ease, color 0.25s ease; }
+
+.image-zoom:hover .image-zoom-icon {
+    background: var(--green);
+    color: #fff; }
 
 /* Context Visuals */
 
