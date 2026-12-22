@@ -705,7 +705,7 @@ section:not(.hero):not(.project-hero).is-visible {
   color: var(--green);
   font-size: 18px;
   line-height: 1;
-  border-radius: 2px;
+  border-radius: 0px;
   transition: background 0.2s ease, color 0.2s ease;
   pointer-events: none; }
 
