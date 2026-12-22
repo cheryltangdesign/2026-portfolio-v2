@@ -682,7 +682,7 @@ section:not(.hero):not(.project-hero).is-visible {
 .image-zoom {
   position: relative;
   width: 100%;
-  cursor: zoom-in;
+  cursor: pointer;
 }
 
 .image-zoom img {
@@ -710,7 +710,6 @@ section:not(.hero):not(.project-hero).is-visible {
 .image-zoom:hover .image-zoom-icon {
   background: var(--green);
   color: var(--white);
-  cursor: pointer;
 }
 
 .lightbox {
