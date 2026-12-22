@@ -680,39 +680,56 @@ section:not(.hero):not(.project-hero).is-visible {
 
 /* Image Zoom */
 .image-zoom {
-    position: relative;
-    display: block;
-    width: 100%;
-    cursor: zoom-in;
-    overflow: hidden; }
+  position: relative;
+  width: 100%;
+  margin: 0;
+  cursor: zoom-in;
+  overflow: visible;
+  transition: transform 0.3s ease; }
 
 .image-zoom img {
-    display: block;
-    width: 100%;
-    height: auto; }
+  display: block;
+  width: 100%;
+  height: auto; }
 
 .image-zoom-icon {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    width: 36px;
-    height: 36px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background: rgba(255, 255, 255, 0.9);
-    color: var(--green);
-    font-size: 16px;
-    line-height: 1;
-
-    border-radius: 3px;
-    transition: background 0.25s ease, color 0.25s ease; }
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--green);
+  font-size: 18px;
+  line-height: 1;
+  border-radius: 2px;
+  transition: background 0.2s ease, color 0.2s ease;
+  pointer-events: none; }
 
 .image-zoom:hover .image-zoom-icon {
-    background: var(--green);
-    color: #fff; }
+  background: var(--green);
+  color: #fff; }
+
+/* Enlarged state */
+.image-zoom.is-zoomed {
+  position: relative;
+  z-index: 100;
+  cursor: zoom-out; }
+
+.image-zoom.is-zoomed img {
+  width: 100%;
+  height: auto; }
+
+.image-zoom.is-zoomed .image-zoom-icon {
+  background: var(--green);
+  color: #fff; }
+
+.image-zoom.is-zoomed:hover .image-zoom-icon {
+  background: var(--green);
+  color: #fff; }
 
 /* Context Visuals */
 
