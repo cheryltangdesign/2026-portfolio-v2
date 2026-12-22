@@ -681,14 +681,35 @@ section:not(.hero):not(.project-hero).is-visible {
 /* Image Zoom */
 .image-zoom {
   position: relative;
+  width: 100%;
   cursor: zoom-in;
 }
+
+.image-zoom img {
+  display: block;
+  width: 100%;
+  height: auto; }
 
 .image-zoom-icon {
   position: absolute;
   top: 12px;
   right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--green);
+  font-size: 18px;
+  line-height: 1;
+  transition: background 0.2s ease, color 0.2s ease;
   pointer-events: none;
+}
+
+.image-zoom:hover .image-zoom-icon {
+  background: var(--green);
+  color: var(--white);
 }
 
 .lightbox {
@@ -706,8 +727,7 @@ section:not(.hero):not(.project-hero).is-visible {
 }
 
 .lightbox.active {
-  display: flex;
-}
+  display: flex; }
 
 .lightbox img {
   width: auto;
@@ -724,7 +744,10 @@ section:not(.hero):not(.project-hero).is-visible {
   color: white;
   font-size: 36px;
   cursor: pointer;
-}
+  transition: color 0.2s ease; }
+
+.lightbox-close:hover {
+  color: var(--green-light); }
 
 /* Enlarged state */
 .image-zoom.is-zoomed {
