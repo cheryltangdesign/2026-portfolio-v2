@@ -711,7 +711,7 @@ section:not(.hero):not(.project-hero).is-visible {
 
 .image-zoom:hover .image-zoom-icon {
   background: var(--green);
-  color: #fff; }
+  color: var(--white); }
 
 /* Enlarged state */
 .image-zoom.is-zoomed {
@@ -727,14 +727,14 @@ section:not(.hero):not(.project-hero).is-visible {
 
 .image-zoom.is-zoomed .image-zoom-icon {
   background: var(--green);
-  color: #fff; }
+  color: var(--white); }
 
 .image-zoom.is-zoomed:hover .image-zoom-icon {
   position: fixed;
   top: 20px;
   right: 20px;
   background: var(--green);
-  color: #fff; }
+  color: var(--white); }
 
 /* Context Visuals */
 
