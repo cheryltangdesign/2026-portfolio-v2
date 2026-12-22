@@ -710,6 +710,7 @@ section:not(.hero):not(.project-hero).is-visible {
 .image-zoom:hover .image-zoom-icon {
   background: var(--green);
   color: var(--white);
+  cursor: pointer;
 }
 
 .lightbox {
