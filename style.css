@@ -715,9 +715,11 @@ section:not(.hero):not(.project-hero).is-visible {
 
 /* Enlarged state */
 .image-zoom.is-zoomed {
-  position: relative;
-  z-index: 100;
-  cursor: zoom-out; }
+  width: auto;
+  height: auto;
+  max-width: 95vw;
+  max-height: 90vh;
+  object-fit: contain; }
 
 .image-zoom.is-zoomed img {
   width: 100%;
@@ -728,6 +730,9 @@ section:not(.hero):not(.project-hero).is-visible {
   color: #fff; }
 
 .image-zoom.is-zoomed:hover .image-zoom-icon {
+  position: fixed;
+  top: 20px;
+  right: 20px;
   background: var(--green);
   color: #fff; }
 
