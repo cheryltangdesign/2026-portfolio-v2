@@ -284,17 +284,12 @@
     </div>
   </footer>
 
-<script src="main.js"></script>
+<div class="lightbox" id="lightbox">
+  <img src="" alt="">
+  <span class="lightbox-close">×</span>
+</div>
 
-<script>
-document.querySelectorAll('.image-zoom').forEach(image => {
-  image.addEventListener('click', () => {
-    const isZoomed = image.classList.contains('is-zoomed');
-    image.classList.toggle('is-zoomed');
-    document.body.style.overflow = isZoomed ? '' : 'hidden';
-  });
-});
-</script>
+<script src="main.js"></script>
   
 </body>
 </html>
