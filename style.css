@@ -698,7 +698,7 @@ section:not(.hero):not(.project-hero).is-visible {
   z-index: 99999;
   width: 100vw;
   height: 100vh;
-  background: rgba(0, 0, 0, 0.92);
+  background: rgba(0, 0, 0, 0.8);
   align-items: center;
   justify-content: center;
   padding: 40px;
