@@ -683,9 +683,7 @@ section:not(.hero):not(.project-hero).is-visible {
   position: relative;
   width: 100%;
   margin: 0;
-  cursor: zoom-in;
-  overflow: visible;
-  transition: transform 0.3s ease; }
+  cursor: zoom-in; }
 
 .image-zoom img {
   display: block;
@@ -704,9 +702,6 @@ section:not(.hero):not(.project-hero).is-visible {
   background: rgba(255, 255, 255, 0.9);
   color: var(--green);
   font-size: 18px;
-  line-height: 1;
-  border-radius: 0px;
-  transition: background 0.2s ease, color 0.2s ease;
   pointer-events: none; }
 
 .image-zoom:hover .image-zoom-icon {
@@ -715,19 +710,33 @@ section:not(.hero):not(.project-hero).is-visible {
 
 /* Enlarged state */
 .image-zoom.is-zoomed {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.9);
+  cursor: zoom-out; }
+
+.image-zoom.is-zoomed img {
   width: auto;
   height: auto;
   max-width: 95vw;
   max-height: 90vh;
   object-fit: contain; }
 
-.image-zoom.is-zoomed img {
-  width: 100%;
-  height: auto; }
-
 .image-zoom.is-zoomed .image-zoom-icon {
-  background: var(--green);
-  color: var(--white); }
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  color: var(--green); }
 
 .image-zoom.is-zoomed:hover .image-zoom-icon {
   position: fixed;
