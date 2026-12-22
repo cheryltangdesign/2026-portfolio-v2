@@ -681,32 +681,50 @@ section:not(.hero):not(.project-hero).is-visible {
 /* Image Zoom */
 .image-zoom {
   position: relative;
-  width: 100%;
-  margin: 0;
-  cursor: zoom-in; }
-
-.image-zoom img {
-  display: block;
-  width: 100%;
-  height: auto; }
+  cursor: zoom-in;
+}
 
 .image-zoom-icon {
   position: absolute;
   top: 12px;
   right: 12px;
-  display: flex;
+  pointer-events: none;
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.92);
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
-  background: rgba(255, 255, 255, 0.9);
-  color: var(--green);
-  font-size: 18px;
-  pointer-events: none; }
+  padding: 40px;
+  cursor: zoom-out;
+}
 
-.image-zoom:hover .image-zoom-icon {
-  background: var(--green);
-  color: var(--white); }
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox img {
+  width: auto;
+  height: auto;
+  max-width: 95vw;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 36px;
+  cursor: pointer;
+}
 
 /* Enlarged state */
 .image-zoom.is-zoomed {
