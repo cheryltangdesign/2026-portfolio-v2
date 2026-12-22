@@ -361,9 +361,9 @@
        display: inline-block;
        padding: 5px 10px;
        border-radius: 20px;
-       background: rgba(250, 249, 247, 0.95);
+       background: rgba(250, 249, 247, 0.9);
        color: var(--green);
-       font-size: 11px;
+       font-size: 12px;
        line-height: 1.4;
        font-weight: 500;
        white-space: nowrap;
