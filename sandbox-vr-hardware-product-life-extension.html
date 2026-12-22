@@ -331,5 +331,14 @@
   </footer>
 
 <script src="main.js"></script>
+
+<script>
+document.querySelectorAll('.zoomable-image').forEach(image => {
+  image.addEventListener('click', () => {
+    image.classList.toggle('is-zoomed');
+  });
+});
+</script>
+  
 </body>
 </html>
