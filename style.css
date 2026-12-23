@@ -363,7 +363,7 @@
        border-radius: 20px;
        background: rgba(250, 249, 247, 0.9);
        color: var(--green);
-       font-size: 12px;
+       font-size: var(--small);
        line-height: 1.4;
        font-weight: 500;
        white-space: nowrap;
